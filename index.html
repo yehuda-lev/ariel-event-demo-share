@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#28543b">
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <title>אריאל | כניסה לדמו</title>
+    <style id="gate-style">
+      :root { font-family: Arial, sans-serif; color: #263b2d; background: #f4f6f1; }
+      * { box-sizing: border-box; }
+      body { display: grid; place-items: center; margin: 0; min-height: 100vh; min-height: 100svh; padding: 18px; }
+      main { width: min(100%,430px); background: #fff; border: 1px solid #dce5da; padding: clamp(20px,6vw,36px); border-radius: 22px; box-shadow: 0 15px 50px #233d3010; }
+      .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: bold; }
+      .mark { display: grid; place-items: center; background: #28543b; color: #ecf1de; width: 42px; height: 42px; border-radius: 14px 14px 14px 5px; font-size: 25px; }
+      h1 { margin: 24px 0 8px; font-size: 30px; letter-spacing: -.04em; }
+      p { color: #4e6152; line-height: 1.55; margin: 0 0 20px; }
+      label { display: block; margin: 0 0 6px; font-weight: bold; font-size: 15px; }
+      input, button { font: inherit; width: 100%; border-radius: 10px; min-height: 46px; }
+      input { border: 1px solid #a5b9a7; padding: 10px 12px; background: #fff; color: #233b2b; text-align: left; }
+      button { margin-top: 12px; color: #fff; background: #28543b; border: 0; font-weight: bold; cursor: pointer; }
+      button:hover { background: #1d422d; }
+      button:disabled { opacity: .7; cursor: progress; }
+      input:focus-visible, button:focus-visible { outline: 3px solid #588264; outline-offset: 3px; }
+      .error { background: #faece7; color: #843f31; border-radius: 8px; padding: 8px; margin: 9px 0 0; }
+    </style>
+    <script type="module" src="./unlock.js"></script>
+  </head>
+  <body>
+    <main id="gate">
+      <div class="brand"><span class="mark" aria-hidden="true">✧</span>אריאל · סטודיו לאירועים</div>
+      <h1>כניסה לדמו</h1>
+      <p>הזינו את סיסמת הגישה שקיבלתם לפתיחת מערכת ההדגמה.</p>
+      <form id="access" autocomplete="off">
+        <label for="pass">סיסמת גישה</label>
+        <input id="pass" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required maxlength="64" dir="ltr">
+        <p id="error" class="error" hidden role="alert"></p>
+        <button type="submit">פתיחת הדמו</button>
+      </form>
+      <noscript>כדי לפתוח את הדמו יש להפעיל JavaScript בדפדפן.</noscript>
+    </main>
+  </body>
+</html>
